@@ -5,4 +5,3 @@ package Polymorphism;
             System.out.println("Animalul produce un sunet.");
         }
     }
-}
